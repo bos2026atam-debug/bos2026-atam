@@ -1,0 +1,8 @@
+{
+  "name": "SIPBOS Disdikbud - Aplikasi RKA & LRA Dinas dan Sekolah SD/SMP",
+  "description": "Aplikasi sinkronisasi RKA (Murni, Perubahan, Kinerja) dan LRA (Semester 1, Semester 2, Kinerja) antara Dinas Pendidikan dan Kebudayaan dengan sekolah SD dan SMP Negeri/Swasta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
